@@ -1,0 +1,104 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: #1c1c1c;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 550px;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+.hero {
+    background-color: #6943FF;
+    color: #FFFFFF;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 34px 20px;
+    gap: 24px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+}
+
+#input-el {
+    width: 117px;
+    height: 83px;
+    background: transparent;
+    border: 2px solid #B295FF;
+    border-radius: 5px;
+    color: #FFFFFF;
+    font-size: 58px;
+    font-weight: 800;
+    text-align: center;
+    outline: none;
+}
+
+/* Removes default up/down spinner arrows in number input */
+#input-el::-webkit-outer-spin-button,
+#input-el::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+#convert-btn {
+    background-color: #FFFFFF;
+    color: #3D3D3D;
+    border: none;
+    border-radius: 5px;
+    padding: 9px 27px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+#convert-btn:hover {
+    background-color: #F4F4F4;
+}
+
+.results {
+    background-color: #F4F4F4;
+    padding: 36px 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 23px;
+}
+
+.card {
+    background-color: #FFFFFF;
+    padding: 31px 20px 20px;
+    border-radius: 4px;
+    text-align: center;
+}
+
+.card h3 {
+    color: #5A537B;
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 9px;
+}
+
+.card p {
+    color: #353535;
+    font-size: 14px;
+    font-weight: 400;
+}
