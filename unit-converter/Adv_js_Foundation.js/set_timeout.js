@@ -1,0 +1,6 @@
+function longanswer(){
+    console.log('the answer is?????????????? of course! if tou got that right , giver yourself a ???????????? 1k points.')
+
+}
+console.log("what is the capital of france?")
+setTimeout(longanswer,5000,"lima and it's 10 points for you")
