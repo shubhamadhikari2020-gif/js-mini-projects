@@ -20,4 +20,4 @@ function checkUsername(username){
     console.log("This line will not be executed if an error is thrown.")
     }
 }
-console.log(checkUsername())
+console.log(checkUsername())x
