@@ -18,3 +18,6 @@ for(const j in user){
 fruits.forEach((fruit,index)=>{
     console.log(fruit,index)
 })
+
+const numbers =[1,2,3,4,5,6,7788]
+console.log(numbers.includes(4444))
