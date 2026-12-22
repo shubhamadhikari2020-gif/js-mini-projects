@@ -13,3 +13,7 @@ const adult1 = ages1.filter(function(age){
     return age > 18
 })
 console.log(adult1)
+const child = ages1.filter(function(age){
+    return age <18
+})
+console.log(child)
