@@ -21,3 +21,11 @@ console.log(sentence.replaceAll(/\b(love|heart)\b/g, function(){
 //love
 //heart
 //I undefined you with all my undefined!
+
+const text = "Please switch off the WIFI before you leave."
+
+const regex = /wifi/gi
+
+const doesMatch = regex.test(text) //boolean
+
+console.log(doesMatch)
